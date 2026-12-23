@@ -1,0 +1,6 @@
+@WeatherServer_HostAddress = https://localhost:7101
+
+GET {{WeatherServer_HostAddress}}/api/weather?city=Kyiv
+Accept: application/json
+
+###
